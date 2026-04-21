@@ -1,0 +1,10 @@
+artifact_location: file:///work/files/workspace/mlruns/0/models/m-00e4cfcdd2d6485ca369e0bf692d03d6/artifacts
+creation_timestamp: 1776809249815
+experiment_id: '0'
+last_updated_timestamp: 1776809259934
+model_id: m-00e4cfcdd2d6485ca369e0bf692d03d6
+model_type: null
+name: forest_reg
+source_run_id: 8fc50b4ee63544bc88fe2f9f9a8c2945
+status: 2
+status_message: null

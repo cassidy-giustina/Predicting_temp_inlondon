@@ -1,0 +1,10 @@
+artifact_location: file:///work/files/workspace/mlruns/0/models/m-75fe0d6553714833982adbad31ffe278/artifacts
+creation_timestamp: 1776809271012
+experiment_id: '0'
+last_updated_timestamp: 1776809281454
+model_id: m-75fe0d6553714833982adbad31ffe278
+model_type: null
+name: tree_reg
+source_run_id: 9aa0acfadbe540c99e018cecc695b0b0
+status: 2
+status_message: null

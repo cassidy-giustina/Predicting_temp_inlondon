@@ -1,0 +1,10 @@
+artifact_location: file:///work/files/workspace/mlruns/0/models/m-94ccd8da869547a88b4fc5d69376fba3/artifacts
+creation_timestamp: 1776809295383
+experiment_id: '0'
+last_updated_timestamp: 1776809304661
+model_id: m-94ccd8da869547a88b4fc5d69376fba3
+model_type: null
+name: lin_reg
+source_run_id: e0ac7fcb4f8f4ac8a80e4a118ac45518
+status: 2
+status_message: null

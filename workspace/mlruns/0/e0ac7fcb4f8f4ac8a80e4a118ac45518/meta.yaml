@@ -1,0 +1,14 @@
+artifact_uri: file:///work/files/workspace/mlruns/0/e0ac7fcb4f8f4ac8a80e4a118ac45518/artifacts
+end_time: 1776809322854
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e0ac7fcb4f8f4ac8a80e4a118ac45518
+run_name: run_2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1776809291825
+status: 3
+tags: []
+user_id: lonts
